@@ -491,3 +491,10 @@ $RECYCLE.BIN/
 /playwright/.auth/
 /user.json
 .azure
+.playwright-mcp/
+
+# Claude Code — share .claude/ and .mcp.json with the team; keep personal files local
+.claude/settings.local.json
+.claude/.credentials.json
+.claude/agents/*.local.md
+
